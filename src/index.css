@@ -1,0 +1,84 @@
+:root {
+  --primary: #7c3f1d;
+  /* Rich Roasted Coffee */
+  --primary-dark: #5a2c12;
+  /* Dark Espresso */
+  --accent: #d97706;
+  /* Warm Caramel */
+  --bg-light: #a1968f;
+  /* Creamy Latte Background */
+  --text-dark: #291d18;
+  /* Dark Roast Text */
+  --text-muted: #6b5a52;
+  /* Muted Mocha Text */
+  --white: #ffffff;
+  --border: #eadcd3;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-main);
+  color: var(--text-dark);
+}
+
+section {
+  padding: 80px 20px;
+  scroll-margin-top: 70px;
+  /* Sticky Navbar ke peeche heading na chhipe */
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+/* Reusable Buttons */
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn-secondary:hover {
+  background: var(--primary);
+  color: var(--white);
+}
