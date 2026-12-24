@@ -82,3 +82,201 @@ section {
   background: var(--primary);
   color: var(--white);
 }
+
+/* Auth & Dashboard Pages (BrewHaven Theme) */
+.auth-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 1rem;
+  background: #faf6f2;
+}
+
+.auth-card,
+.dashboard-card {
+  width: 100%;
+  max-width: 410px;
+  background: #ffffff;
+  padding: 1.75rem 2rem;
+  border-radius: 16px;
+  border: 1px solid #eadfd5;
+  box-shadow: 0 12px 30px rgba(62, 39, 35, 0.08);
+}
+
+.auth-card .btn-primary,
+.dashboard-card .btn-outline {
+  width: 100%;
+  padding: 0.78rem 1rem;
+  font-size: 0.96rem;
+  border-radius: 8px;
+}
+
+.muted {
+  color: #6d5d53;
+  font-size: 0.9rem;
+  margin-bottom: 1.4rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.auth-form label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3e2723;
+}
+
+.auth-form input {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #d7c7b9;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #6f4e37;
+}
+
+.right-link {
+  text-align: right;
+  font-size: 0.85rem;
+}
+
+.right-link a,
+.switch-text a {
+  color: #6f4e37;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.divider {
+  text-align: center;
+  color: #8d7b6f;
+  margin: 1.1rem 0;
+  font-size: 0.85rem;
+}
+
+.btn-google {
+  width: 100%;
+  background: #ffffff;
+  color: #3e2723;
+  padding: 0.72rem;
+  border-radius: 8px;
+  border: 1px solid #d7c7b9;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-google:hover {
+  background: #f5ebe1;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #3e2723;
+  border: 1px solid #6f4e37;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.full {
+  width: 100%;
+}
+
+.switch-text {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.error-msg {
+  color: #c62828;
+  background: #ffebee;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-top: 0.8rem;
+}
+
+.success-msg {
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-top: 0.8rem;
+  font-weight: 600;
+}
+
+.profile-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #faf6f2;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.avatar-lg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #6f4e37;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  object-fit: cover;
+}
+
+.status-badge {
+  display: inline-block;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.75rem;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.bookings-box {
+  margin-bottom: 1.5rem;
+}
+
+.bookings-box h3 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.booking-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem;
+  background: #faf6f2;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.time-tag {
+  color: #6f4e37;
+  font-weight: 700;
+}
+
+.loader-box {
+  text-align: center;
+  padding: 6rem 1rem;
+  color: #6d5d53;
+}
