@@ -1,10 +1,22 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 import './Contact.css';
 
 export default function Contact() {
+    const { user } = useAuth();
     const [formData, setFormData] = useState({ name: '', email: '', message: '' });
     const [status, setStatus] = useState({ type: '', text: '' });
+
+    useEffect(() => {
+        if (user) {
+            setFormData((prev) => ({
+                ...prev,
+                name: user.displayName || prev.name,
+                email: user.email || prev.email,
+            }));
+        }
+    }, [user]);
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -21,7 +33,11 @@ export default function Contact() {
         }
 
         setStatus({ type: 'success', text: 'Thank you! Your table inquiry has been received.' });
-        setFormData({ name: '', email: '', message: '' });
+        setFormData({
+            name: user?.displayName || '',
+            email: user?.email || '',
+            message: '',
+        });
     };
 
     return (
@@ -70,7 +86,7 @@ export default function Contact() {
                     </form>
 
                     <div className="contact-details">
-                        <h3>Cafe Location & Hours</h3>
+                        <h3>Cafe Location &amp; Hours</h3>
                         <div className="detail-item">
                             <MapPin color="#060301" /> <span>42 Roast Street, C-Scheme, Jaipur</span>
                         </div>
