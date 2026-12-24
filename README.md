@@ -3,8 +3,8 @@
 A modern, responsive web application for **BrewHaven Cafe** built with **React + Vite**, **React Router DOM**, and **Firebase Authentication**.
 
 ## 🌐 Live Links
-- **Live Website (Vercel):** [https://vercel.app]((https://brewhaven-cafe-zeta.vercel.app/)
-- **GitHub Repository:** [https://github.com/Sulochnabudia/Brewhaven-cafe](https://github.com/Sulochnabudia/Brewhaven-cafe)
+- **Live Website (Vercel):**  ((https://brewhaven-cafe-zeta.vercel.app/)
+- **GitHub Repository:**   [https://github.com/Sulochnabudia/Brewhaven-cafe](https://github.com/Sulochnabudia/Brewhaven-cafe)
 
 ---
 
