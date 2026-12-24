@@ -5,7 +5,7 @@ export default function Dashboard() {
     const { user, logout } = useAuth();
     const navigate = useNavigate();
 
-    const name = user?.displayName || user?.email?.split("@")[0] || "Member";
+    const name = user?.displayName || user?.email?.split("@")[0] || "Coffee Lover";
     const initial = name.charAt(0).toUpperCase();
 
     async function handleLogout() {
@@ -17,7 +17,7 @@ export default function Dashboard() {
         <div className="auth-page">
             <div className="dashboard-card">
                 <h2>Welcome, {name}!</h2>
-                <p className="muted">You are logged in to your member portal</p>
+                <p className="muted">Your BrewHaven Rewards &amp; Orders</p>
 
                 <div className="profile-banner">
                     {user?.photoURL ? (
@@ -33,14 +33,14 @@ export default function Dashboard() {
                 </div>
 
                 <div className="bookings-box">
-                    <h3>My Upcoming Classes</h3>
+                    <h3>Recent Cafe Orders</h3>
                     <div className="booking-item">
-                        <span>Morning Mobility Flow</span>
-                        <span className="time-tag">Tomorrow, 7:30 AM</span>
+                        <span>Caramel Macchiato + Croissant</span>
+                        <span className="time-tag">Completed</span>
                     </div>
                     <div className="booking-item">
-                        <span>Core &amp; Functional Strength</span>
-                        <span className="time-tag">Friday, 6:00 PM</span>
+                        <span>Hazelnut Cold Brew</span>
+                        <span className="time-tag">Ready for Pickup</span>
                     </div>
                 </div>
 
