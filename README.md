@@ -82,12 +82,19 @@ brewhaven-cafe/
 - Added a floating Back-to-Top button that fades in after scrolling 400px and scrolls smoothly to the top.
 
 ## 📸 Screenshots
+<img width="1366" height="768" alt="Screenshot (831)" src="https://github.com/user-attachments/assets/f36daddb-014b-47ca-8b25-64e0dfbf3634" />
+
+<img width="1366" height="768" alt="Screenshot (832)" src="https://github.com/user-attachments/assets/7c545c69-5e03-4045-9297-c221e1565cc3" />
+
+<img width="1366" height="768" alt="Screenshot (833)" src="https://github.com/user-attachments/assets/ec15254a-8069-4af9-8922-983564919758" />
+
+<img width="1366" height="768" alt="Screenshot (834)" src="https://github.com/user-attachments/assets/7769ad24-df3b-4440-9419-6320b20ba53a" />
+
+<img width="1366" height="768" alt="Screenshot (835)" src="https://github.com/user-attachments/assets/9e494454-9232-4979-9fe2-5e367098f0db" />
+
+<img width="1366" height="768" alt="Screenshot (836)" src="https://github.com/user-attachments/assets/1d517a79-1b9c-4d76-b9b8-d95e0505bdb7" />
 
 <img width="1366" height="768" alt="Screenshot (837)" src="https://github.com/user-attachments/assets/fa0bd871-8663-4002-9ee2-a53e724bafa9" />
-
-
-
-
 
 
 ## 🚀 How to Run Locally
