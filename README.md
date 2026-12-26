@@ -62,6 +62,39 @@ brewhaven-cafe/
 
 ---
 
+
+
+
+---
+
+## 🆕 New Website Features
+
+### 1. Searchable & Filterable Menu (`/menu`)
+- Added a dedicated `/menu` page with 12+ cafe items across **Coffee**, **Snacks**, and **Desserts**.
+- Built case-insensitive real-time search combined with category filter chips, live item count, and an empty state with a **Clear filters** reset button.
+
+### 2. Site-Wide Dark Mode
+- Implemented `ThemeContext` using CSS custom properties (`:root` and `[data-theme="dark"]`), `localStorage` persistence, and `prefers-color-scheme` system detection.
+- Added an inline script in `index.html` to eliminate any white flash on reload and an accessible Sun/Moon toggle button in both desktop and mobile navbars.
+
+### 3. Scroll Reveal Animations & Back-to-Top Button
+- Created a reusable `<Reveal>` wrapper using the browser's `IntersectionObserver` API with `prefers-reduced-motion` accessibility support.
+- Added a floating Back-to-Top button that fades in after scrolling 400px and scrolls smoothly to the top.
+
+## 📸 Screenshots
+
+<img width="1366" height="768" alt="Screenshot (837)" src="https://github.com/user-attachments/assets/fa0bd871-8663-4002-9ee2-a53e724bafa9" />
+<img width="1366" height="768" alt="Screenshot (836)" src="https://github.com/user-attachments/assets/96f70e22-ee82-451d-ae8c-a5802b917827" />
+<img width="1366" height="768" alt="Screenshot (835)" src="https://github.com/user-attachments/assets/8f16d10c-6f8b-413d-907d-b2e85247aae4" />
+<img width="1366" height="768" alt="Screenshot (834)" src="https://github.com/user-attachments/assets/be1917e4-3cec-4bc6-b3b5-0466c02afbe3" />
+<img width="1366" height="768" alt="Screenshot (833)" src="https://github.com/user-attachments/assets/ce6668e5-eb9f-46a8-8961-f05c7699e380" />
+<img width="1366" height="768" alt="Screenshot (832)" src="https://github.com/user-attachments/assets/706e5901-b81a-4116-9edb-ec9f39881f7e" />
+<img width="1366" height="768" alt="Screenshot (831)" src="https://github.com/user-attachments/assets/9edd5b1c-0d41-4ab1-aac7-24b02e10bb5d" />
+
+
+
+
+
 ## 🚀 How to Run Locally
 
 1. **Clone the repository:**
