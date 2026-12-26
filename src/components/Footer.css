@@ -1,6 +1,7 @@
 .footer {
-    background: var(--text-dark);
-    color: var(--white);
+    background: #1e1612;
+    color: #f5efe6;
+    border-top: 1px solid var(--border);
     padding: 48px 20px 24px;
 }
 
@@ -11,7 +12,7 @@
     flex-wrap: wrap;
     gap: 24px;
     padding-bottom: 32px;
-    border-bottom: 1px solid #4a372f;
+    border-bottom: 1px solid #3a2b24;
 }
 
 .footer-links,
@@ -29,7 +30,7 @@
 
 .footer-links a:hover,
 .social-icons a:hover {
-    color: var(--white);
+    color: #ffffff;
 }
 
 .footer-bottom {

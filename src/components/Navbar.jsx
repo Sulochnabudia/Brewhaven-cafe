@@ -1,12 +1,13 @@
 import { useState, useEffect } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Menu, X, Coffee } from 'lucide-react';
+import { Menu, X, Coffee, Sun, Moon } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { useTheme } from '../context/ThemeContext';
 import './Navbar.css';
 
 const navItems = [
     { id: 'home', label: 'Home' },
-    { id: 'features', label: 'Menu & Perks' },
+    { id: 'features', label: 'Perks' },
     { id: 'about', label: 'About' },
     { id: 'testimonials', label: 'Testimonials' },
     { id: 'contact', label: 'Contact' },
@@ -18,6 +19,7 @@ export default function Navbar() {
     const [activeSection, setActiveSection] = useState('home');
 
     const { user, logout } = useAuth();
+    const { theme, toggleTheme } = useTheme();
     const navigate = useNavigate();
     const location = useLocation();
 
@@ -73,10 +75,29 @@ export default function Navbar() {
                                 </Link>
                             </li>
                         ))}
+                        <li>
+                            <Link
+                                to="/menu"
+                                className={location.pathname === '/menu' ? 'active' : ''}
+                                onClick={() => setMenuOpen(false)}
+                            >
+                                Menu
+                            </Link>
+                        </li>
                     </ul>
 
                     {menuOpen && (
                         <div className="mobile-auth-actions" style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '12px' }}>
+                            <button
+                                type="button"
+                                onClick={toggleTheme}
+                                aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                                className="btn btn-outline"
+                                style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}
+                            >
+                                {theme === 'dark' ? <><Sun size={18} /> Light Mode</> : <><Moon size={18} /> Dark Mode</>}
+                            </button>
+
                             {user ? (
                                 <>
                                     <Link to="/dashboard" className="btn btn-primary" onClick={() => setMenuOpen(false)}>
@@ -101,6 +122,15 @@ export default function Navbar() {
                 </nav>
 
                 <div className="desktop-cta" style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                    <button
+                        type="button"
+                        onClick={toggleTheme}
+                        aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+                        className="theme-toggle-btn"
+                    >
+                        {theme === 'dark' ? <Sun size={19} /> : <Moon size={19} />}
+                    </button>
+
                     {user ? (
                         <>
                             <Link

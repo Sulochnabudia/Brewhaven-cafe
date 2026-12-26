@@ -6,27 +6,36 @@ import About from "../components/About";
 import Testimonials from "../components/Testimonials";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
+import Reveal from "../components/Reveal";
 
 export default function Home() {
-    const { hash } = useLocation();
+  const { hash } = useLocation();
 
-    useEffect(() => {
-        if (hash) {
-            const target = document.querySelector(hash);
-            if (target) {
-                target.scrollIntoView({ behavior: "smooth" });
-            }
-        }
-    }, [hash]);
+  useEffect(() => {
+    if (hash) {
+      const target = document.querySelector(hash);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  }, [hash]);
 
-    return (
-        <main>
-            <Hero />
-            <Features />
-            <About />
-            <Testimonials />
-            <Contact />
-            <Footer />
-        </main>
-    );
+  return (
+    <main>
+      <Hero />
+      <Reveal>
+        <Features />
+      </Reveal>
+      <Reveal>
+        <About />
+      </Reveal>
+      <Reveal>
+        <Testimonials />
+      </Reveal>
+      <Reveal>
+        <Contact />
+      </Reveal>
+      <Footer />
+    </main>
+  );
 }
