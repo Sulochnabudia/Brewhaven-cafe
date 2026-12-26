@@ -84,12 +84,7 @@ brewhaven-cafe/
 ## 📸 Screenshots
 
 <img width="1366" height="768" alt="Screenshot (837)" src="https://github.com/user-attachments/assets/fa0bd871-8663-4002-9ee2-a53e724bafa9" />
-<img width="1366" height="768" alt="Screenshot (836)" src="https://github.com/user-attachments/assets/96f70e22-ee82-451d-ae8c-a5802b917827" />
-<img width="1366" height="768" alt="Screenshot (835)" src="https://github.com/user-attachments/assets/8f16d10c-6f8b-413d-907d-b2e85247aae4" />
-<img width="1366" height="768" alt="Screenshot (834)" src="https://github.com/user-attachments/assets/be1917e4-3cec-4bc6-b3b5-0466c02afbe3" />
-<img width="1366" height="768" alt="Screenshot (833)" src="https://github.com/user-attachments/assets/ce6668e5-eb9f-46a8-8961-f05c7699e380" />
-<img width="1366" height="768" alt="Screenshot (832)" src="https://github.com/user-attachments/assets/706e5901-b81a-4116-9edb-ec9f39881f7e" />
-<img width="1366" height="768" alt="Screenshot (831)" src="https://github.com/user-attachments/assets/9edd5b1c-0d41-4ab1-aac7-24b02e10bb5d" />
+
 
 
 
